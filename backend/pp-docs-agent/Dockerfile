@@ -1,5 +1,5 @@
 # ── Stage 1: Build dependencies ────────────────────────────────────────────
-FROM python:3.12-slim AS builder
+FROM python:3.15-slim AS builder
 
 WORKDIR /app
 
@@ -23,7 +23,7 @@ RUN python -m venv /app/venv && \
     fi
 
 # ── Stage 2: Runtime image ─────────────────────────────────────────────────
-FROM python:3.12-slim AS runtime
+FROM python:3.15-slim AS runtime
 
 WORKDIR /app
 
